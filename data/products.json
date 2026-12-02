@@ -302,6 +302,18 @@
       "material": "Kithul Wood",
       "features": ["Available in small and large", "Hand-crafted kithul wood", "Perfect for keeping soap dry", "Bathroom essential"]
     },
+	{
+      "id": "cardpack-holder",
+      "name": "Kithul Wood Card Pack Holder",
+      "category": "trays",
+      "image": "cardpack-holder.jpg",
+      "price": 2000,
+      "priceLabel": null,
+      "size": "Standard",
+      "description": "Hand-crafted kithul wood card holder, perfect for neatly storing and organizing your playing cards. A stylish and durable addition to your game nights.",
+      "material": "Kithul Wood",
+      "features": ["Hand-crafted kithul wood", "Smooth interior finish", "Perfect for jewellery storage", "Makes a great gift"]
+    },
     {
       "id": "jewellery-box",
       "name": "Kithul Wood Jewellery Box",
@@ -349,6 +361,18 @@
       "description": "Elegant hand-crafted kithul wood tissue box cover. Adds style to any room.",
       "material": "Kithul Wood",
       "features": ["Hand-crafted kithul wood", "Stylish home accessory", "Easy tissue access", "Complements any decor"]
+    },
+	{
+      "id": "key-tag",
+      "name": "Kithul Wood Key Tag",
+      "category": "home",
+      "image": "key-tag.jpg",
+      "price": 9000,
+      "priceLabel": null,
+      "size": "Standard",
+      "description": "Hand-crafted kithul wood key tags with custom laser-engraved text or artwork. Perfect for personal use or gifting.",
+      "material": "Kithul Wood",
+      "features": ["Hand-crafted kithul wood", "Adds natural elegance", "Coordinated design", "All pieces match beautifully"]
     },
     {
       "id": "tissue-holder",
