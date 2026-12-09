@@ -801,3 +801,6 @@ a:focus-visible, button:focus-visible{
   0%, 100% { transform: translateX(0); }
   50%      { transform: translateX(4px); }
 }
+.hours-detail{ text-align:right; }
+.map-link{ color:var(--amber-light); font-weight:600; text-decoration:none; }
+.map-link:hover{ text-decoration:underline; }
