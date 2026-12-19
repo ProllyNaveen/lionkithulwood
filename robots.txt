@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lionkithulwood.com.lk/sitemap.xml
