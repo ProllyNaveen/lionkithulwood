@@ -62,6 +62,18 @@
       "material": "Halmilla Wood",
       "features": ["Hand-turned halmilla wood", "Perfect for tea or coffee", "Natural wood finish", "One-of-a-kind grain pattern"]
     },
+	{
+      "id": "menucard-folder",
+      "name": "Kithul Menu Card Folder",
+      "category": "trays",
+      "image": "menucard-folder.jpg",
+      "price": 4500,
+      "priceLabel": null,
+      "size": "Standard",
+      "description": "Hand-crafted kithul wood menu card folder, designed to elegantly display menus in restaurants, cafés, and hotels. A natural and stylish addition to any dining space.",
+      "material": "Kithul Wood",
+      "features": ["Hand-crafted from natural kithul wood", "Perfect for displaying restaurant menus", "Elegant natural wood grain patterns", "Durable and unique design"]
+    },
     {
       "id": "tea-cup-set",
       "name": "Coconut Tea Cup Set with Kithul Tray",
